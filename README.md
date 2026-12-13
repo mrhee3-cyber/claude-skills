@@ -9,6 +9,10 @@ Design skills for Claude Code. They load automatically in any session that uses 
 | impeccable | https://github.com/pbakaus/impeccable |
 | hallmark | https://github.com/Nutlope/hallmark |
 | frontend-design | https://github.com/anthropics/claude-plugins-official |
+| gsap-core, gsap-timeline, gsap-scrolltrigger, gsap-plugins, gsap-utils, gsap-react, gsap-frameworks, gsap-performance | https://github.com/greensock/gsap-skills |
+| lenis | https://github.com/darkroomengineering/lenis |
+
+React Bits (https://github.com/DavidHDev/react-bits) has no free skill: it is a library of animated React components that Claude adds to a project with `npx shadcn@latest add @react-bits/<Component>-TS-TW`, plus an optional MCP server (https://reactbits.dev/get-started/mcp).
 
 Each skill keeps its original license. To update one, copy its folder again from the source repo.
 
