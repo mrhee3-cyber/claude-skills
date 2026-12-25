@@ -33,3 +33,16 @@ cd claude-skills; powershell -ExecutionPolicy Bypass -File .\install.ps1
 ```
 
 To update later, run `git pull` in the folder and run the install script again. It replaces each skill folder with the repo's copy; skills you installed from elsewhere are left alone.
+
+## Also recommended: Everything Claude Code (install separately)
+
+https://github.com/affaan-m/everything-claude-code is a large free plugin: 329 skills, 72 agents, 99 commands, plus hooks that run during sessions. It is not copied into this repo: it has to be installed as a plugin to work as designed, and its authors warn against installing it twice in two different ways.
+
+Install it on each computer from inside Claude Code:
+
+```
+/plugin marketplace add https://github.com/affaan-m/ECC
+/plugin install ecc@ecc
+```
+
+Or run its guided installer: `npx ecc-universal install --guided`. Start a new session afterwards and run `/plugin list` to check that `ecc@ecc` is on.
